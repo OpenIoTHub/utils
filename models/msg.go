@@ -128,6 +128,7 @@ type ReqNewP2PCtrlAsServer struct {
 	IntranetPort int
 	ExternalIp   string
 	ExternalPort int
+	AuthToken    string `json:"AuthToken,omitempty"`
 }
 
 //让内网端以dial的身份连接我
@@ -136,6 +137,7 @@ type ReqNewP2PCtrlAsClient struct {
 	IntranetPort int
 	ExternalIp   string
 	ExternalPort int
+	AuthToken    string `json:"AuthToken,omitempty"`
 }
 
 //TODO:NETINFO Model
